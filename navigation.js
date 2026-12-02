@@ -270,6 +270,7 @@
   const fine = matchMedia('(min-width:701px) and (hover: hover) and (pointer: fine)');
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
   const labels = {
+    origin: ['PRODUCT', 'CONCEPT'],
     ibm: ['GROWTH', 'COMMUNITY'],
     aven: ['PRODUCT DESIGN', 'HEALTHCARE'],
     thrive: ['WINNING PITCH', 'PRODUCT DESIGN'],
